@@ -1,6 +1,7 @@
 # Retseptiraamat
+Tegu on veebirakenduse loomise projektiga, mille käigus üritatakse luua retseptidest koosnev keskkond. Peale selle, et sealt lihtsalt retsepte leida, saab kasutaja kirja panna endal kodus olevaid toiduaineid. Seejärel näitab rakendus retsepte, mis koosnevad kasutaja poolt lisatud toiduainetest.
 
-#### Members:
+### Meeskond:
 Marianne Dengo  
 Martin Salus  
 Andro Margens  
