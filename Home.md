@@ -1,8 +1,8 @@
 # Retseptiraamat
 
 #### Members:
-Marianne Dengo
-Martin Salus
-Andro Margens
+Marianne Dengo  
+Martin Salus  
+Andro Margens  
 
 
