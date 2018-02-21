@@ -1,8 +1,8 @@
 Siia tuleb info 1. etapi kohta informatsioon
 
-### Prototüüp
+## Prototüüp
 
-### Projektiplaan
+## Projektiplaan
 
 Funktsionaalsed nõuded:  
 1.  
