@@ -4,6 +4,7 @@ Siia tuleb info 1. etapi kohta informatsioon
 Igaüks lisab faili koodirepositooriumisse ja muudab kellegi teise poolt lisatud faili.
 
 ## Prototüüp
+(Prototüüp)[https://github.com/amargens/Retseptiraamat/tree/master/prototyyp]
 
 ## Projektiplaan
 
