@@ -7,10 +7,4 @@ Siia tuleb info 1. etapi kohta informatsioon
 [Prototüüp](https://github.com/amargens/Retseptiraamat/tree/master/prototyyp)
 
 ## Projektiplaan
-
-Funktsionaalsed nõuded:  
-1.  
-2.  
-3.  
-4.  
-5.  
+[Projektiplaan](https://github.com/amargens/Retseptiraamat/wiki/Projektiplaan)
