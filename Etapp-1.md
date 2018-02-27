@@ -1,4 +1,3 @@
-Siia tuleb info 1. etapi kohta informatsioon
 
 ## Koodirepositooriumi üles seadmine
 [Koodirepositoorium](https://github.com/amargens/Retseptiraamat)
