@@ -1,7 +1,7 @@
 Siia tuleb info 1. etapi kohta informatsioon
 
 ## Koodirepositooriumi üles seadmine
-Igaüks lisab faili koodirepositooriumisse ja muudab kellegi teise poolt lisatud faili.
+[Koodirepositoorium](https://github.com/amargens/Retseptiraamat)
 
 ## Prototüüp
 [Prototüüp](https://github.com/amargens/Retseptiraamat/tree/master/prototyyp)
