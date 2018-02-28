@@ -7,3 +7,6 @@
 
 ## Projektiplaan
 [Projektiplaan](https://github.com/amargens/Retseptiraamat/wiki/Projektiplaan)
+
+## Testkeskkond
+[Testkeskkond](http://retseptiraamat.epizy.com/)
