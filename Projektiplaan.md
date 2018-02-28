@@ -35,3 +35,12 @@ Jooksvad punktid:
 * Aknasuuruste tugi (1p)
 * Veebilehitsejate tugi (1p)
 * Heade praktikate järgimine (3p)
+Võtted:
+* [CDN failide test (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/CDN)
+### 3. etapp
+Võtted:
+* [Andmete salvestamine andmebaasi (1,2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
+* [Agregeeritud andmete esitamine (1,2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
+* [Andmebaasi andmete esitamine (sh. JOIN lause)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
+* 
+
