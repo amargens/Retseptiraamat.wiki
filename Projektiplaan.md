@@ -17,7 +17,20 @@
 ## Meeskond ja rollid
 Meeskonda kuuluvad Marianne Dengo, Martin Salus ja Andro Margens. Rollide suhtes oleme avatud. Iga meeskonnaliige valib endale mingi võtte ja siis üritab sellega tegeleda. Proovime ülesandeid jagada nii, et igaüks saab kogemusi erinevatest valdkondadest. Ülesandega hätta sattumisel proovime üksteist aidata, selleks ongi meeskond. Hetkel eksperimenteerime ilma juhita ja proovime lahendada iseseisvalt.
 
-### 1. etapp
-* [Rakenduse koodirepositooriumi üles seadmine - 1p](https://courses.cs.ut.ee/2018/vl/spring/Main/Koodirepositoorium)
-* [Prototüüp - 3p](https://courses.cs.ut.ee/2018/vl/spring/Main/Protot%C3%BC%C3%BCp)
-* [Projektiplaan - 5p](https://courses.cs.ut.ee/2018/vl/spring/Main/Projektiplaan)
+## Tööülesannete jaotus
+Issue link
+
+
+### 1. etapp (15p)
+* [Rakenduse koodirepositooriumi üles seadmine (1p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Koodirepositoorium)
+* [Prototüüp (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Protot%C3%BC%C3%BCp)
+* [Projektiplaan (5p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Projektiplaan)
+* [Rakenduse ülesseadmine testkeskkonda (6p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Testkeskkond)
+### 2. etapp
+* [(X)HTML kehtivus(2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Kehtivus)
+* [CSS kehtivus (2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Kehtivus)
+* [WCAG Tase AA (1p)](https://www.w3.org/TR/WCAG20/)
+* Kujundus, sisu ja loogika on eraldatud (2p)
+* Aknasuuruste tugi (1p)
+* Veebilehitsejate tugi (1p)
+* 
