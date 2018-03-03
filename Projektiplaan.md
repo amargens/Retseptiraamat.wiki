@@ -47,9 +47,17 @@ Võtted:
 * [Andmebaasi andmete esitamine (sh. JOIN lause) (1,2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 * Interaktiivne ehk rakendusesisene abiinfo (1,2p)
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1,2p)
+* [Leheosade hilisem laadimine (1,2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/LeheosadeHilisemLaadimine)
 * 
 ### 4. etapp
 Võtted:
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1p)
-* [AJAX viited (bookmarks) (1p)](https://courses.cs.ut.ee/2018/vl/spring/Main/AJAX)
+* [AJAX viited (1p)](https://courses.cs.ut.ee/2018/vl/spring/Main/AJAX)
+* [XML-põhiste keelte kooskasutus (1p)](https://courses.cs.ut.ee/2018/vl/spring/Main/XML)
+* [Automaatteavitus (1p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Automaatteavitus)
+* [Andmete surumine (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/AndmeteSurumine)
+* [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Offline)
+* [AJAX kasutamine (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/AJAX)
+* 
+
 
