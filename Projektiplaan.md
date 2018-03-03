@@ -37,14 +37,14 @@ Jooksvad punktid:
 * Aknasuuruste tugi (1p)
 * Veebilehitsejate tugi (1p)
 * Heade praktikate järgimine (3p)
-* Funktsionaalsus (1p)
 
 Võtted:
 * [CDN failide test (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/CDN)
 * [Andmete salvestamine andmebaasi (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 * [Agregeeritud andmete esitamine (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
+* Funktsionaalsus (1p)
 ### 3. etapp
-* Jooksvad punktid  
+* Jooksvad punktid (12p)  
 
 Võtted:
 * [Andmebaasi andmete esitamine (sh. JOIN lause) (1,2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
@@ -54,6 +54,8 @@ Võtted:
 * Mitmekeelne kasutajaliides (3p)
 * Funktsionaalsus (1p)
 ### 4. etapp
+* Jooksvad punktid (12p)
+
 Võtted:
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1p)
 * [AJAX viited (1p)](https://courses.cs.ut.ee/2018/vl/spring/Main/AJAX)
@@ -66,19 +68,23 @@ Võtted:
 * Funktsionaalsus (2p)
 
 ### 5. etapp
+* Jooksvad punktid (12p)
+
 Võtted: 
 * [Otsingumootoritele optimeerimine](https://courses.cs.ut.ee/2018/vl/spring/Main/SOA)
 * [Autentimine (ID-kaart või Smart ID)](https://courses.cs.ut.ee/2018/vl/spring/Main/Autentimine)
 * Funktsionaalsus (1p)
 
 ### 6. etapp
+* Jooksvad punktid (12p)
+
 Võtted:
 * [Päringute arvu ja mahu piiramine (6p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Optimeerimine)
 * [Automaattestid (6p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Testid)
 * [Jõudlustestid (6p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Testid)
 
 ### 7. etapp
-* Jooksvad punktid
+* Jooksvad punktid (12p)
 
 
 
