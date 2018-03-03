@@ -28,7 +28,7 @@ Issue link
 * [Prototüüp (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Protot%C3%BC%C3%BCp)
 * [Projektiplaan (5p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Projektiplaan)
 * [Rakenduse ülesseadmine testkeskkonda (6p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Testkeskkond)
-### 2. etapp
+### 2. etapp (17,2p)
 Jooksvad punktid (12p):  
 * [(X)HTML kehtivus(2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Kehtivus)
 * [CSS kehtivus (2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Kehtivus)
@@ -43,7 +43,7 @@ Võtted:
 * [Andmete salvestamine andmebaasi (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 * [Agregeeritud andmete esitamine (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 * Funktsionaalsus (1p)
-### 3. etapp
+### 3. etapp (20,8p)
 * Jooksvad punktid (12p)  
 
 Võtted:
@@ -53,7 +53,7 @@ Võtted:
 * [Leheosade hilisem laadimine (1,2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/LeheosadeHilisemLaadimine)
 * Mitmekeelne kasutajaliides (3p)
 * Funktsionaalsus (1p)
-### 4. etapp
+### 4. etapp (30p)
 * Jooksvad punktid (12p)
 
 Võtted:
@@ -65,17 +65,19 @@ Võtted:
 * [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Offline)
 * [AJAX kasutamine (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/AJAX)
 * [Autentimine (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Autentimine)
+* [Faililaadimisevorm](https://courses.cs.ut.ee/2018/vl/spring/Main/Faililaadimisevorm)
 * Funktsionaalsus (2p)
 
-### 5. etapp
+### 5. etapp (25p)
 * Jooksvad punktid (12p)
 
 Võtted: 
-* [Otsingumootoritele optimeerimine](https://courses.cs.ut.ee/2018/vl/spring/Main/SOA)
-* [Autentimine (ID-kaart või Smart ID)](https://courses.cs.ut.ee/2018/vl/spring/Main/Autentimine)
+* [Otsingumootoritele optimeerimine (2,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/SOA)
+* [Autentimine (ID-kaart või Smart ID) (4,8p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Autentimine)
+* [Külastajate statistika kogumine (4,8p)](https://courses.cs.ut.ee/2018/vl/spring/Main/KylastajateStatistikaKogumine)
 * Funktsionaalsus (1p)
 
-### 6. etapp
+### 6. etapp (30p)
 * Jooksvad punktid (12p)
 
 Võtted:
@@ -83,7 +85,7 @@ Võtted:
 * [Automaattestid (6p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Testid)
 * [Jõudlustestid (6p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Testid)
 
-### 7. etapp
+### 7. etapp (12p)
 * Jooksvad punktid (12p)
 
 
