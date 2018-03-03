@@ -29,7 +29,7 @@ Issue link
 * [Projektiplaan (5p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Projektiplaan)
 * [Rakenduse ülesseadmine testkeskkonda (6p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Testkeskkond)
 ### 2. etapp
-Jooksvad punktid:  
+Jooksvad punktid (12p):  
 * [(X)HTML kehtivus(2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Kehtivus)
 * [CSS kehtivus (2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Kehtivus)
 * [WCAG Tase AA (1p)](https://www.w3.org/TR/WCAG20/)
