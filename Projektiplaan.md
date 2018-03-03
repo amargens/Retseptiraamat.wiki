@@ -22,7 +22,7 @@ Meeskonda kuuluvad Marianne Dengo, Martin Salus ja Andro Margens. Rollide suhtes
 ## Tööülesannete jaotus
 [Tööülesanded](https://github.com/amargens/Retseptiraamat/issues)
 
-## Ajakava - kokku 151p
+## Ajakava - kokku 152p
 ### 1. etapp (15p)
 * [Rakenduse koodirepositooriumi üles seadmine (1p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Koodirepositoorium)
 * [Prototüüp (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Protot%C3%BC%C3%BCp)
@@ -53,7 +53,7 @@ Võtted:
 * [Leheosade hilisem laadimine (1,2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/LeheosadeHilisemLaadimine)
 * Mitmekeelne kasutajaliides (3p)
 * Funktsionaalsus (1p)
-### 4. etapp (30p)
+### 4. etapp (31p)
 * Jooksvad punktid (12p)
 
 Võtted:
