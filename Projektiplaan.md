@@ -22,7 +22,7 @@ Meeskonda kuuluvad Marianne Dengo, Martin Salus ja Andro Margens. Rollide suhtes
 ## Tööülesannete jaotus
 [Tööülesanded](https://github.com/amargens/Retseptiraamat/issues)
 
-## Ajakava - kokku 151p
+## Ajakava - kokku 154,6p
 ### 1. etapp (15p)
 * [Rakenduse koodirepositooriumi üles seadmine (1p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Koodirepositoorium)
 * [Prototüüp (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Protot%C3%BC%C3%BCp)
@@ -43,13 +43,14 @@ Võtted:
 * [Andmete salvestamine andmebaasi (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 * [Agregeeritud andmete esitamine (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 * Funktsionaalsus (1p)
-### 3. etapp (20,8p)
+### 3. etapp (24,4p)
 * Jooksvad punktid (12p)  
 
 Võtted:
 * [Andmebaasi andmete esitamine (sh. JOIN lause) (1,2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 * Interaktiivne ehk rakendusesisene abiinfo (1,2p)
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1,2p)
+* Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3,6p)
 * [Leheosade hilisem laadimine (1,2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/LeheosadeHilisemLaadimine)
 * Mitmekeelne kasutajaliides (3p)
 * Funktsionaalsus (1p)
