@@ -44,7 +44,8 @@ Võtted:
 * [Andmete salvestamine andmebaasi (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 * [Agregeeritud andmete esitamine (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 ### 3. etapp
-* Jooksvad punktid
+* Jooksvad punktid  
+
 Võtted:
 * [Andmebaasi andmete esitamine (sh. JOIN lause) (1,2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 * Interaktiivne ehk rakendusesisene abiinfo (1,2p)
