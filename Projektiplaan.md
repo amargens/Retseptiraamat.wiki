@@ -20,7 +20,7 @@
 Meeskonda kuuluvad Marianne Dengo, Martin Salus ja Andro Margens. Rollide suhtes oleme avatud. Iga meeskonnaliige valib endale mingi võtte ja siis üritab sellega tegeleda. Proovime ülesandeid jagada nii, et igaüks saab kogemusi erinevatest valdkondadest. Ülesandega hätta sattumisel proovime üksteist aidata, selleks ongi meeskond. Hetkel eksperimenteerime ilma juhita ja proovime lahendada iseseisvalt.
 
 ## Tööülesannete jaotus
-[Jaotus](https://github.com/amargens/Retseptiraamat/issues)
+[Tööülesanded](https://github.com/amargens/Retseptiraamat/issues)
 
 ## Ajakava - kokku 151p
 ### 1. etapp (15p)
