@@ -13,6 +13,8 @@
 * Kindla retsepti otsimine võtmesõnaga
 * Kasutaja registreerimine ja sisse logimine
 * Retseptide salvestamine lemmikute hulka
+* Retseptide lisamine kasutaja poolt
+* Kasutajal on võimalik enda tehtud konto kustutada
 
 ## Meeskond ja rollid
 Meeskonda kuuluvad Marianne Dengo, Martin Salus ja Andro Margens. Rollide suhtes oleme avatud. Iga meeskonnaliige valib endale mingi võtte ja siis üritab sellega tegeleda. Proovime ülesandeid jagada nii, et igaüks saab kogemusi erinevatest valdkondadest. Ülesandega hätta sattumisel proovime üksteist aidata, selleks ongi meeskond. Hetkel eksperimenteerime ilma juhita ja proovime lahendada iseseisvalt.
@@ -38,10 +40,10 @@ Jooksvad punktid:
 
 Võtted:
 * [CDN failide test (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/CDN)
+* [Andmete salvestamine andmebaasi (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
+* [Agregeeritud andmete esitamine (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 ### 3. etapp
 Võtted:
-* [Andmete salvestamine andmebaasi (1,2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
-* [Agregeeritud andmete esitamine (1,2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 * [Andmebaasi andmete esitamine (sh. JOIN lause)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 * 
 
