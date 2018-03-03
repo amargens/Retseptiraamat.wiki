@@ -65,7 +65,7 @@ Võtted:
 * [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Offline)
 * [AJAX kasutamine (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/AJAX)
 * [Autentimine (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Autentimine)
-* [Faililaadimisevorm](https://courses.cs.ut.ee/2018/vl/spring/Main/Faililaadimisevorm)
+* [Faililaadimisevorm (1p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Faililaadimisevorm)
 * Funktsionaalsus (2p)
 
 ### 5. etapp (25p)
