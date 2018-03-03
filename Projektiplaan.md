@@ -22,7 +22,7 @@ Meeskonda kuuluvad Marianne Dengo, Martin Salus ja Andro Margens. Rollide suhtes
 ## Tööülesannete jaotus
 Issue link
 
-## Ajakava
+## Ajakava - kokku 151p
 ### 1. etapp (15p)
 * [Rakenduse koodirepositooriumi üles seadmine (1p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Koodirepositoorium)
 * [Prototüüp (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Protot%C3%BC%C3%BCp)
