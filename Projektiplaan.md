@@ -22,7 +22,7 @@ Meeskonda kuuluvad Marianne Dengo, Martin Salus ja Andro Margens. Rollide suhtes
 ## Tööülesannete jaotus
 Issue link
 
-
+## Ajakava
 ### 1. etapp (15p)
 * [Rakenduse koodirepositooriumi üles seadmine (1p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Koodirepositoorium)
 * [Prototüüp (3p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Protot%C3%BC%C3%BCp)
@@ -44,6 +44,12 @@ Võtted:
 * [Agregeeritud andmete esitamine (1,4p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
 ### 3. etapp
 Võtted:
-* [Andmebaasi andmete esitamine (sh. JOIN lause)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
+* [Andmebaasi andmete esitamine (sh. JOIN lause) (1,2p)](https://courses.cs.ut.ee/2018/vl/spring/Main/Andmebaas)
+* Interaktiivne ehk rakendusesisene abiinfo (1,2p)
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1,2p)
 * 
+### 4. etapp
+Võtted:
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1p)
+* [AJAX viited (bookmarks) (1p)](https://courses.cs.ut.ee/2018/vl/spring/Main/AJAX)
 
