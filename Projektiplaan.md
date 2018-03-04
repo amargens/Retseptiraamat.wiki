@@ -17,7 +17,7 @@
 * Kasutajal on võimalik enda tehtud konto kustutada
 
 ## Meeskond ja rollid
-Meeskonda kuuluvad Marianne Dengo, Martin Salus ja Andro Margens. Rollide suhtes oleme avatud. Iga meeskonnaliige valib endale mingi võtte ja siis üritab sellega tegeleda. Proovime ülesandeid jagada nii, et igaüks saab kogemusi erinevatest valdkondadest. Ülesandega hätta sattumisel proovime üksteist aidata, selleks ongi meeskond. Hetkel eksperimenteerime ilma juhita ja proovime lahendada iseseisvalt.
+Meeskonda kuuluvad Marianne Dengo, Martin Salus ja Andro Margens. Rollide suhtes oleme avatud. Iga meeskonnaliige valib endale mingi võtte ja siis üritab sellega tegeleda. Proovime ülesandeid jagada nii, et igaüks saab kogemusi erinevatest valdkondadest. Ülesandega hätta sattumisel proovime üksteist aidata, selleks ongi meeskond. Hetkel eksperimenteerime ilma juhita ja proovime lahendada iseseisvalt. Meeskonna suhtlus toimub Facebook'i kaudu.
 
 ## Tööülesannete jaotus
 [Tööülesanded](https://github.com/amargens/Retseptiraamat/issues)
