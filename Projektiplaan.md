@@ -5,6 +5,7 @@
 * MySQL
 * Javascript
 * Bootstrap
+Vajadusel jQuery
 
 ## Funktsionaalsused
 * Kõikide retseptide sirvimine
