@@ -4,7 +4,7 @@
 * PHP koos Codeigniteri raamistikuga
 * MySQL
 * Javascript
-* Bootstrap
+* Bootstrap  
 Vajadusel jQuery
 
 ## Funktsionaalsused
