@@ -7,6 +7,6 @@ Martin Salus
 Andro Margens  
 
 ### Testkeskkond:
-[http://retseptiraamat.epizy.com/](http://retseptiraamat.epizy.com/)
+[http://retseptikas.000webhostapp.com/](http://retseptikas.000webhostapp.com/)
 
 
