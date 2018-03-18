@@ -4,4 +4,6 @@
 **2.4** [Faililaadimisevorm (1,4p)](https://github.com/amargens/Retseptiraamat/blob/master/retseptiraamat/application/models/recipes.php) - Õnnestunud pildi panemisel näitab retsepti lisamisel pilti. Vigase pildi korral näidatakse tühja faili, kus kirjas "Contect Image". Hiljem teeme errori edastuse paremaks, aga praegune lahendus on selline. Ehk kui pilti näitab, siis on hästi, kui ei näita, siis halvasti.  
 **2.5** Funktsionaalsuse eest tuleb äkki 1p, sest retsepti lisamine toimib ja lisatud retsepti saab lugeda retsepti vaatamise lehel, mis toiduained seal on ja õpetus.  
 
+[Uuendatud testkeskkond asub siin: (punktid juba 1. etapis saadud)](http://retseptikas.000webhostapp.com/)
+
 
