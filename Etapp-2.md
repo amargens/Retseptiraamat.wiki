@@ -6,6 +6,6 @@
 
 [Uuendatud testkeskkond asub siin: (punktid juba 1. etapis saadud)](http://retseptikas.000webhostapp.com/)
 
-Avaleht ja Kõik retseptid viivad samasse faili hetkel. Tahtsime enne, et kõik retseptid leiaks ülesse ja siis hakata nüüd spetsiifilisemaks minema.
+Avaleht ja Kõik retseptid viivad samasse faili hetkel. Tahtsime enne, et kõik retseptid leiaks enne üles ja siis hakata nüüd spetsiifilisemaks minema.
 
 
