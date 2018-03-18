@@ -1,1 +1,2 @@
-Siia tuleb etapp 2 kohta asjad.
+**2.1** [Andmete salvestamine andmebaasi (1,4p)](https://github.com/amargens/Retseptiraamat/blob/master/retseptiraamat/application/models/recipes.php)
+**2.1** 
