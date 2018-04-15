@@ -1,2 +1,5 @@
-**4.1** - Jooksvad punktid
-**4.2** - 
+**4.1** - Jooksvad punktid  
+**4.2** - [Agregeeritud andmete esitamine - Group by kasutamine retseptide otsimisel koosisosade järgi](https://github.com/amargens/Retseptiraamat/blob/master/retseptiraamat/application/models/recipes.php)  
+**4.3** - [Külastajate statistika kogumine - kogub informatsiooni veebilehitseja, külastuse kellaaja ja külastatud lehe kohta](https://github.com/amargens/Retseptiraamat/blob/master/retseptiraamat/application/controllers/Stats.php)  
+**4.4**  [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust - testimiseks minna Otsing lehele ja siis interneti ühendust piirata. Seejärel otsida retsept koostisosade järgi.](https://github.com/amargens/Retseptiraamat/blob/master/retseptiraamat/js/advsearch.js)  
+**4.5** [XML-põhiste keelte kooskasutus](https://github.com/amargens/Retseptiraamat/blob/master/retseptiraamat/application/views/contact.php)  
