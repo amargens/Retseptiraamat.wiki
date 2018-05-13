@@ -1,0 +1,1 @@
+Siia tuleb info etapp 6 jaoks.
