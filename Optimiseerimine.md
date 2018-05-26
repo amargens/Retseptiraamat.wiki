@@ -3,5 +3,5 @@ Optimiseerimisel kasutasime GTmetrix'i. Sai tehtud logo pakkimist väiksemaks ja
 Algus:
 ![1.](https://i.imgur.com/cOISuLW.png)  
 
-Logo pakkimisel ja skriptide viimine footer'isse tulemus:
+Logo pakkimisel ja skriptide viimine footer'isse tulemus - Lehe laadimine kiirenes 0.4 sekundit ja kogu lehekülje suurus vähenes:
 ![2.](https://i.imgur.com/TfdwZ4Z.png)
