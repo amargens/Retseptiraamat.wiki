@@ -7,4 +7,7 @@ Logo pakkimisel ja skriptide viimine footer'isse tulemus - Lehe laadimine kiiren
 ![2.](https://i.imgur.com/TfdwZ4Z.png)  
 
 Viisime footer'isse ka kaardi css laadimise. Lehe laadimine 1.1 sekundi peale, mis on juba väga hea.
-![3.](https://i.imgur.com/Hlam5jE.png)
+![3.](https://i.imgur.com/Hlam5jE.png)  
+
+Defer kaudu javascripti edasi lükkamine. Kogu lehekülje suurus suurenes, aga GTmetrix skoor on nüüd 92 ja A.
+![4.](https://i.imgur.com/NV2cSv6.png)
