@@ -11,3 +11,6 @@ Viisime footer'isse ka kaardi css laadimise. Lehe laadimine 1.1 sekundi peale, m
 
 Defer kaudu javascripti edasi lükkamine. Kogu lehekülje suurus suurenes, aga GTmetrix skoor on nüüd 92 ja A. YSlow skoor vähenes.
 ![4.](https://i.imgur.com/NV2cSv6.png)
+
+Osa CSS failidest panime kokku. Parandas GTmetrix skoori oluliselt.
+![5.](https://i.imgur.com/X8OeYQu.png)
