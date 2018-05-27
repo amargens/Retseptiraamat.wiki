@@ -13,4 +13,7 @@ Defer kaudu javascripti edasi lükkamine. Kogu lehekülje suurus suurenes, aga G
 ![4.](https://i.imgur.com/NV2cSv6.png)
 
 Osa CSS failidest panime kokku. Parandas GTmetrix skoori oluliselt.
-![5.](https://i.imgur.com/X8OeYQu.png)
+![5.](https://i.imgur.com/X8OeYQu.png)  
+
+Lõpptulemus:  
+Parandasime avalehe laadimise aega 0.8 sekundi võrra. Samuti saime kogu lehekülje suurust väiksemaks 29KB võrra. Requestide arv suurenes kuidagi 1 võrra, see tuli pärast defer kasutamist. Lõpptulemusel PageSpeed skoor paranes 5% ja Yslow skoor 3%.
