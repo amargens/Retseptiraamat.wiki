@@ -1,4 +1,7 @@
-Optimeerimisel kasutasime GTmetrix'i. Sai tehtud logo pakkimist väiksemaks ja veel skriptide lisamine footer'isse. See tähendab seda, et skriptid laetakse ära viimasena, mis kiirendab lehekülje laadimist. Samuti kiirendab laadimist pildi kokkupakkimine.
+Optimeerimisel kasutasime GTmetrix'i. Sai tehtud logo pakkimist väiksemaks ja veel skriptide lisamine footer'isse. See tähendab seda, et skriptid laetakse ära viimasena, mis kiirendab lehekülje laadimist. Samuti kiirendab laadimist pildi kokkupakkimine.  
+
+Lõpptulemus:  
+Parandasime avalehe laadimise aega 0.8 sekundi võrra. Samuti saime kogu lehekülje suurust väiksemaks 29KB võrra. Requestide arv suurenes kuidagi 1 võrra, see tuli pärast defer kasutamist. Lõpptulemusel PageSpeed skoor paranes 5% ja Yslow skoor 3%.  
 
 Algus:
 ![1.](https://i.imgur.com/cOISuLW.png)  
@@ -14,6 +17,3 @@ Defer kaudu javascripti edasi lükkamine. Kogu lehekülje suurus suurenes, aga G
 
 Osa CSS failidest panime kokku. Parandas GTmetrix skoori oluliselt.
 ![5.](https://i.imgur.com/X8OeYQu.png)  
-
-Lõpptulemus:  
-Parandasime avalehe laadimise aega 0.8 sekundi võrra. Samuti saime kogu lehekülje suurust väiksemaks 29KB võrra. Requestide arv suurenes kuidagi 1 võrra, see tuli pärast defer kasutamist. Lõpptulemusel PageSpeed skoor paranes 5% ja Yslow skoor 3%.
