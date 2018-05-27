@@ -1,4 +1,4 @@
-Optimeerimisel kasutasime GTmetrix'i. Sai tehtud logo pakkimist väiksemaks ja veel skriptide lisamine footer'isse. See tähendab seda, et skriptid laetakse ära viimasena, mis kiirendab lehekülje laadimist. Samuti kiirendab laadimist pildi kokkupakkimine.  
+Optimeerimisel kasutasime GTmetrix'i. Sai tehtud logo pakkimist väiksemaks ja veel skriptide lisamine footer'isse. See tähendab seda, et skriptid laetakse ära viimasena, mis kiirendab lehekülje laadimist. Samuti kiirendab laadimist pildi kokkupakkimine. Samuti sai mõned CSS failid kokku pandud, et pole eraldi.  
 
 Lõpptulemus:  
 Parandasime avalehe laadimise aega 0.8 sekundi võrra. Samuti saime kogu lehekülje suurust väiksemaks 29KB võrra. Requestide arv suurenes kuidagi 1 võrra, see tuli pärast defer kasutamist. Lõpptulemusel PageSpeed skoor paranes 5% ja YSlow skoor 1%.  
